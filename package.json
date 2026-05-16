@@ -1,0 +1,27 @@
+{
+    "name": "my-enterprise-plugin",
+    "version": "1.0.0",
+    "description": "Enterprise WordPress Plugin",
+    "private": true,
+
+    "scripts": {
+        "build":   "webpack --mode=production",
+        "dev":     "webpack --mode=development",
+        "watch":   "webpack --mode=development --watch",
+        "lint:js": "eslint assets/src/js",
+        "lint:css": "stylelint assets/src/css/**/*.css"
+    },
+
+    "devDependencies": {
+        "@wordpress/scripts": "^30.0",
+        "webpack": "^5.91",
+        "webpack-cli": "^5.1",
+        "mini-css-extract-plugin": "^2.9",
+        "css-loader": "^7.1",
+        "postcss-loader": "^8.1",
+        "autoprefixer": "^10.4",
+        "eslint": "^9.0",
+        "stylelint": "^16.5",
+        "stylelint-config-standard": "^36.0"
+    }
+}
